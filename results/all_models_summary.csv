@@ -1,0 +1,7 @@
+model,accuracy,precision,recall,f1_score,notes
+Text-only BERT,0.6672,0.6839,0.6244,0.6506,Unimodal text baseline (bert-base-uncased)
+Audio-only MLP,0.6763,0.6792,0.6888,0.6792,Unimodal speech prosody baseline (566 stats)
+Baseline Concat Fusion,0.6687,0.6701,0.6546,0.6618,Naive early/intermediate concatenation
+Late Fusion (alpha=0.5),0.6996,0.7216,0.6696,0.6892,Decision-level ensemble (Best Accuracy & F1)
+Gated Multimodal Fusion,0.6849,0.6841,0.6965,0.6864,Learned dynamic sigmoid gating (Best End-to-End Model)
+Incongruity Multimodal Fusion,0.6423,0.6096,0.7972,0.6820,Subspace difference & product (Highest Recall 79.72%)

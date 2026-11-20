@@ -1,0 +1,11 @@
+{
+  "include": ["."],
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "reportMissingTypeStubs": "none",
+  "extraPaths": [
+    "/opt/homebrew/lib/python3.11/site-packages",
+    "/opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages",
+    "./sarcastone_env/lib/python3.11/site-packages"
+  ]
+}
