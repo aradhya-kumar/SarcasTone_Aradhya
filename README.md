@@ -81,7 +81,7 @@ SarcasTone/
 ├── app.py                                   # Streamlit interactive web application
 ├── run_app.sh                               # 1-click launcher script for macOS/Linux
 ├── SarcasTone_IEEE_Research_Paper.pdf       # 7-page publication-grade IEEE research paper
-├── SarcasTone_Executive_Presentation.pptx   # 10-slide executive widescreen slide deck
+├── SarcasTone_Presentation.pptx             # Project presentation slide deck
 ├── FINAL_PROJECT_REPORT_AND_DOCUMENTATION.md# Comprehensive academic project report
 ├── SarcasTone_Experiments.ipynb             # Google Colab training notebook
 ├── colab_data/                              # Verified dataset files
