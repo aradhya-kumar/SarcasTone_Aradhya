@@ -6,7 +6,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Interactive%20UI-FF4B4B.svg)](https://streamlit.io/)
 [![Dataset](https://img.shields.io/badge/Dataset-MUStARD%20%7C%20MUStARD%2B%2B-green.svg)](https://github.com/soujanyaporia/MUStARD)
 
-> **College Final-Year NLP Project**  
+> **NLP Porject**  
 > Jointly analyzing **textual semantics** and **acoustic speech prosody** to detect sarcasm when words and tone contradict each other.
 
 ---
